@@ -1,0 +1,47 @@
+{
+  "version": "3.6.0.227",
+  "assets": [
+    {
+      "name": "Patch_Xpand_AntiAmend_2D-Android_ASTC_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_2D-Android_ASTC_100_P.pak",
+      "sha256": "1341c1ae2ef8628b4c7f209cac4664f32e98d818a40a54ed3084555e66f88ce2",
+      "size": 1454730455
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_Basic-Universal_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_Basic-Universal_100_P.pak",
+      "sha256": "9335443427a1611296dda13f6636f02a4c30b5363e08fafe3d16cb5855f2bbf0",
+      "size": 27112
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_House-Universal_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_House-Universal_100_P.pak",
+      "sha256": "27b9a49742215a7a9cb35f73204bcd2433039ddd6c59b743d3dfae79725158f6",
+      "size": 224880
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_Login-Universal_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_Login-Universal_100_P.pak",
+      "sha256": "7f5c04f2ea7907e535d3241c3f576d86712cbc07578d8317bf78ead84e70e493",
+      "size": 2169
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_Model-Android_ASTC_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_Model-Android_ASTC_100_P.pak",
+      "sha256": "431e45ca9940f7ff398ec5a45185d55b2f8f3ac0cca67f283227fc90a69f4efb",
+      "size": 468548628
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_Plot-Android_ASTC_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_Plot-Android_ASTC_100_P.pak",
+      "sha256": "f56730eb0bd3743411a02e5dc17865d603536174a1539542275731b0d6ac4968",
+      "size": 91975941
+    },
+    {
+      "name": "Patch_Xpand_AntiAmend_Scene-Universal_100_P.pak",
+      "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-3.6.0.227-2026-12-17/Patch_Xpand_AntiAmend_Scene-Universal_100_P.pak",
+      "sha256": "b918cc3e39b3e91c6a50b937634714a8c9e38449530733d437e8646f42476f46",
+      "size": 136133
+    }
+  ]
+}
